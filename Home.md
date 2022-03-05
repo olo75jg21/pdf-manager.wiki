@@ -1,4 +1,5 @@
 ### Technologia:
+* C#
 * .NET
 
 ### Architektura:

@@ -1,2 +1,11 @@
-Welcome to the pdf-manager wiki!
-EO dodajcie tu coś POW!
+### Technologia:
+* .NET
+
+### Architektura:
+* obiektowa
+* jednowarstwowa
+
+### Funkcjonalność:
+* intuicyjne GUI 
+* wyszukiwanie informacji w wielu pdfach naraz 
+* zarządzanie wyszukanymi informacjami z pdfów

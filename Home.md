@@ -5,7 +5,7 @@
 
 ### Architektura:
 * obiektowa
-* jednowarstwowa
+* model-view-controller
 
 ### Funkcjonalność:
 * intuicyjne GUI 

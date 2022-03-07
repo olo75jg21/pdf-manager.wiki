@@ -1,6 +1,7 @@
 ### Technologia:
 * C#
 * .NET
+* WPF
 
 ### Architektura:
 * obiektowa

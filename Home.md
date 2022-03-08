@@ -18,14 +18,15 @@
 
 ### Drzewko katalogowe
 * pozwalające na łatwe i szybkie wybieranie plików pdf na których chcemy aktualnie pracować 
-* możliwość filtracji, która pozwoli na skonkretyzowanie plików pdf, które chcemy aktualnie odnaleźć w drzewku 
+* możliwość filtracji, która pozwoli na skonkretyzowanie plików pdf, które chcemy aktualnie odnaleźć w drzewku
 
 ### Wyszukiwarka informacji
-* która pozwala wyszukać przez nas pożądanych informacji
+* która pozwala wyszukać przez nas pożądanych informacji w wielu plikach pdf naraz 
+* możliwość wyboru konkretnych wyników wyszukiwania i ich wydzielenia poprzez funkcję "Merge", która pozwoli na utworzenie nowego pliku pdf składającego się tylko z wybranych przez nas informacji
 
-* możliwość wyboru konkretnych wyników wyszukiwania i ich wydzielenia poprzez funkcję "Merge", która pozwoli na utworzenie nowego pliku pdf składającego się tylko z wybranych przez nas informacji 
+### Operacje na wybranych plikach pdf 
+* funkcja "Merge" pozwalająca na łączenie różnych plików pdf w jeden spójny, z opcją wybrania konkretnych stron z pdfów 
+* funkcja "Split" pozwalająca na podzielenie jednego pliku pdf na kilka innych, gdzie każdy z nich zawiera wybrane przez nas konkretne strony 
 
-
-* wyszukiwanie informacji w wielu pdfach naraz 
-* zarządzanie wyszukanymi informacjami z pdfów
-* proste operacje na wielu plikach pdf
+### Szyfrowanie plików 
+* pozwala na ustawienie hasła na plikach, które powstały korzystając z funkcji "Merge" oraz "Split"

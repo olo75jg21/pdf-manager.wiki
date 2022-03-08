@@ -16,7 +16,7 @@
 
 ## Funkcjonalność:
 
-###Drzewko katalogowe
+### Drzewko katalogowe
 * pozwalające na łatwe i szybkie wybieranie plików pdf na których chcemy aktualnie pracować 
 * możliwość filtracji, która pozwoli na skonkretyzowanie plików pdf, które chcemy aktualnie odnaleźć w drzewku 
 

@@ -15,7 +15,11 @@
 * WPF
 
 ### Funkcjonalność:
-* intuicyjne GUI 
+* Drzewko katalogowe
+> pozwalające na łatwe i szybkie wybieranie plików pdf na których chcemy aktualnie pracować 
+> możliwość filtracji, która pozwoli na skonkretyzowanie plików pdf, które chcemy aktualnie odnaleźć w drzewku 
+
+
 * wyszukiwanie informacji w wielu pdfach naraz 
 * zarządzanie wyszukanymi informacjami z pdfów
 * proste operacje na wielu plikach pdf

@@ -1,11 +1,18 @@
-### Technologia:
+### Skład grupy:
+* Jakub Olcha
+* Michał Ślifierski
+* Piotr Tarczyński
+
+### Temat projektu:
+* Aplikacja służąca do zarządzania plikami pdf
+
+### Rodzaj aplikacji:
+* Desktopowa
+
+### Języki programowania i użyte technologie:
 * C#
 * .NET
 * WPF
-
-### Architektura:
-* obiektowa
-* model-view-controller
 
 ### Funkcjonalność:
 * intuicyjne GUI 

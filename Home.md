@@ -4,7 +4,7 @@
 * Piotr Tarczyński
 
 ## Temat projektu:
-* Aplikacja służąca do zarządzania plikami pdf
+* Aplikacja służąca do wyszukiwania informacji w plikach pdf oraz zarządzanie znalezionymi wynikami 
 
 ## Rodzaj aplikacji:
 * Desktopowa

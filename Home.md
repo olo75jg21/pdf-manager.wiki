@@ -16,12 +16,12 @@
 
 ## Funkcjonalność:
 
-### Drzewko katalogowe
+### Drzewo katalogowe
 * pozwalające na łatwe i szybkie wybieranie plików pdf na których chcemy aktualnie pracować 
-* możliwość filtracji, która pozwoli na skonkretyzowanie plików pdf, które chcemy aktualnie odnaleźć w drzewku
+* możliwość filtracji, która pozwoli na skonkretyzowanie plików pdf, które chcemy aktualnie odnaleźć w drzewie
 
 ### Wyszukiwarka informacji
-* która pozwala wyszukać przez nas pożądanych informacji w wielu plikach pdf naraz 
+* która pozwala wyszukać przez nas pożądanych informacji w wielu plikach pdf jednocześnie
 * możliwość wyboru konkretnych wyników wyszukiwania i ich wydzielenia poprzez funkcję "Merge", która pozwoli na utworzenie nowego pliku pdf składającego się tylko z wybranych przez nas informacji
 
 ### Operacje na wybranych plikach pdf 
